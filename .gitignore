@@ -1,17 +1,29 @@
+# Dependencies
 node_modules/
+
+# Expo / React Native cache
 .expo/
 .expo-shared/
 dist/
 build/
 
+# Native projects (генерируются через expo prebuild)
 ios/
 android/
+
+# Logs
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# IDE/OS
+# Metro / Watchman
+.mexpo/
+.metro/
+.tmp/
+
+# IDE / OS
 .idea/
 .vscode/
 .DS_Store
+Thumbs.db
